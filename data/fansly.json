@@ -3920,5 +3920,17 @@
     "discount": 7.99,
     "price_Solo": 5,
     "price_Premium": 7.99
+  },
+  {
+    "date": "2026-12-01",
+    "followers_count": 587,
+    "following_count": 0,
+    "picture_count": 5,
+    "video_count": 22,
+    "like_count": 785,
+    "price": 7.99,
+    "discount": 7.99,
+    "price_Solo": 5,
+    "price_Premium": 7.99
   }
 ]
