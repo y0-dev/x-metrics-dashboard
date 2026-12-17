@@ -6245,7 +6245,17 @@
     "following_count": 1,
     "picture_count": 18,
     "video_count": 29,
-    "like_count": 2,
+    "like_count": 29,
+    "price": 7.99,
+    "discount": 7.99
+  },
+  {
+    "date": "2026-12-02",
+    "followers_count": 0,
+    "following_count": 1,
+    "picture_count": 18,
+    "video_count": 29,
+    "like_count": 29,
     "price": 7.99,
     "discount": 7.99
   },
